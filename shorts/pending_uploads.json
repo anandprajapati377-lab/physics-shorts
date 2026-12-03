@@ -1,0 +1,245 @@
+{
+ "note": "Pending scheduled uploads. Upload each with privacy_status private + publish_at; skip any whose title is already on the channel.",
+ "items": [
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v2-car-lightning.mp4",
+   "title": "Lightning Hits Your Car. You Survive. #shorts",
+   "description": "Lightning hits your car and you survive, but not because of the rubber tyres. The metal body carries the current around you: electrostatic shielding. Class 12 Electrostatics for JEE / NEET.\n\n⚡ Challenge: a hollow metal sphere carries a charge Q. What is the electric field at its centre? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #electrostatics",
+   "tags": [
+    "electrostatic shielding",
+    "faraday cage",
+    "lightning car",
+    "electric field",
+    "conductors",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-06T17:00:00+05:30",
+   "sheet_row": 269
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v7-water-bucket.mp4",
+   "title": "Upside Down Bucket. Not a Drop Falls. #shorts",
+   "description": "Swing a bucket of water over your head and the water stays in. Why doesn't gravity pour it out? It's motion in a vertical circle, with the minimum speed at the top: v = √(gr). Class 11 for JEE / NEET.\n\n🪣 Challenge: with a 1 m swing, what is the minimum speed at the BOTTOM to just make it over the top (no push after the bottom)? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #circularmotion",
+   "tags": [
+    "vertical circular motion",
+    "centripetal force",
+    "minimum speed at top",
+    "water bucket experiment",
+    "circular motion",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-07T07:00:00+05:30",
+   "sheet_row": 82
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v14-tir.mp4",
+   "title": "Light Can Get Trapped Inside Glass #shorts",
+   "description": "Tilt a light beam past 42° inside glass and not a single ray escapes. Total internal reflection is how undersea fibre-optic cables carry the internet. Class 12 Ray Optics for JEE / NEET.\n\n💎 Challenge: diamond has refractive index 2.42. Is its critical angle BIGGER or SMALLER than glass's (≈42°)? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #rayoptics",
+   "tags": [
+    "total internal reflection",
+    "critical angle",
+    "optical fibre",
+    "ray optics",
+    "refraction",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-07T17:00:00+05:30",
+   "sheet_row": 385
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v3-lift-scale.mp4",
+   "title": "Your Weighing Scale Lies in a Lift #shorts",
+   "description": "Why does a scale show 72 kg going up and 48 kg going down, and 0 when the cable snaps? The scale reads the normal force N = m(g ± a), not your mass. Class 11 Laws of Motion for JEE / NEET.\n\n🛗 Challenge: a lift moves up at a constant speed. What does the scale show for a 60 kg person? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #lawsofmotion",
+   "tags": [
+    "apparent weight",
+    "normal force",
+    "lift physics",
+    "laws of motion",
+    "weightlessness",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-08T07:00:00+05:30",
+   "sheet_row": 62
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v17-wing-lift.mp4",
+   "title": "How a 400-Tonne Plane Stays Up #shorts",
+   "description": "Wings push air down, so the air pushes the wing up. The air over the top is also faster, so its pressure is lower. Plus the 'equal time' myth your textbook diagram might have taught you. Class 11 Fluids (Bernoulli) for JEE / NEET.\n\n✈️ Challenge: why do planes take off INTO the wind? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #bernoulli",
+   "tags": [
+    "aeroplane lift",
+    "bernoulli principle",
+    "aerofoil",
+    "newton third law",
+    "dynamic lift",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-08T17:00:00+05:30",
+   "sheet_row": 154
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v8-raindrops.mp4",
+   "title": "Rain Falls From 2 km. Why Doesn't It Hurt? #shorts",
+   "description": "With no air, a raindrop falling from 2 km would hit you at 720 km/h. In real air it lands at under 10 m/s. The reason is terminal velocity. Class 11 Fluids (viscosity and Stokes' law) for JEE / NEET.\n\n🌧️ Challenge: for a tiny droplet obeying Stokes' law, if its radius doubles, how many times faster does it fall? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #fluids",
+   "tags": [
+    "terminal velocity",
+    "stokes law",
+    "viscosity",
+    "air resistance",
+    "raindrops",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-09T07:00:00+05:30",
+   "sheet_row": 158
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v4-bridge-resonance.mp4",
+   "title": "Soldiers Marched. The Bridge Fell. #shorts",
+   "description": "In 1831, the Broughton Suspension Bridge in England collapsed while 74 soldiers marched across it in step. The cause: resonance. When a periodic force matches a bridge's natural frequency, its amplitude keeps growing. Class 11 Oscillations for JEE / NEET.\n\n🌉 Challenge: a swing has a natural period of 2 s. How often should you push it to make it go highest? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #oscillations",
+   "tags": [
+    "resonance",
+    "natural frequency",
+    "forced oscillations",
+    "broughton bridge",
+    "soldiers break step",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-09T17:00:00+05:30",
+   "sheet_row": 221
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v13-horse-cart.mp4",
+   "title": "Newton's Third Law Says This Horse Can't Move #shorts",
+   "description": "If the cart pulls the horse back just as hard as the horse pulls the cart, how does anything move? The famous horse-and-cart paradox, solved with free-body diagrams. Class 11 Laws of Motion for JEE / NEET.\n\n🚚🦟 Challenge: a truck hits a mosquito. Which one feels the BIGGER force? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #lawsofmotion",
+   "tags": [
+    "newton third law",
+    "horse cart paradox",
+    "action reaction",
+    "free body diagram",
+    "laws of motion",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-10T07:00:00+05:30",
+   "sheet_row": 54
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v19-emc2.mp4",
+   "title": "The Energy Hidden in One Gram #shorts",
+   "description": "One gram of mass holds 9 × 10¹³ joules, equal to 25 million units of electricity. That is E = mc², shown with real numbers, from uranium fission to the Sun. Class 12 Nuclei for JEE / NEET.\n\n☕ Challenge: does a cup of tea weigh MORE when it's hot than when it's cold? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #nuclei",
+   "tags": [
+    "e=mc2",
+    "mass energy equivalence",
+    "nuclear energy",
+    "nuclei class 12",
+    "fission",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-10T17:00:00+05:30",
+   "sheet_row": 447
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v9-needle.mp4",
+   "title": "This Steel Needle Floats on Water #shorts",
+   "description": "Steel is almost 8× denser than water, yet a needle placed gently on the surface floats. Buoyancy isn't what holds it up. Surface tension is. Class 11 Fluids for JEE / NEET.\n\n🪡 Challenge: is it EASIER or HARDER to float the needle on HOT water? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #fluids",
+   "tags": [
+    "surface tension",
+    "floating needle",
+    "water strider",
+    "properties of fluids",
+    "surface energy",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-11T07:00:00+05:30",
+   "sheet_row": 160
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v10-free-kick.mp4",
+   "title": "Why This Football Bends Mid-Air #shorts",
+   "description": "A free kick that looks like it's going wide, then swerves into the net. The secret is spin and the Magnus effect, explained with Bernoulli's principle. Class 11 Fluids for JEE / NEET.\n\n⚽ Challenge: a table tennis ball is hit with TOPSPIN. Does it dip faster or float longer? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #bernoulli",
+   "tags": [
+    "magnus effect",
+    "bernoulli principle",
+    "spinning ball",
+    "banana kick",
+    "dynamic lift",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-11T17:00:00+05:30",
+   "sheet_row": 155
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v5-steel-ship.mp4",
+   "title": "Why Doesn't a Steel Ship Sink? #shorts",
+   "description": "A steel nail sinks, but a steel ship weighing thousands of tonnes floats. The answer is Archimedes' principle: upthrust equals the weight of the water displaced. Class 11 Fluids for JEE / NEET.\n\n🚢 Challenge: a ship sails from a river into the salty sea. Does it float higher, lower, or the same? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #fluids",
+   "tags": [
+    "archimedes principle",
+    "buoyancy",
+    "upthrust",
+    "law of flotation",
+    "density",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-12T07:00:00+05:30",
+   "sheet_row": 147
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v15-banking.mp4",
+   "title": "Why Race Tracks Are Tilted #shorts",
+   "description": "Some speedway turns are banked more than 30°. Tilting the road lets the normal force help turn the car, and it gives a 'perfect speed' for each curve. Class 11 Laws of Motion (banking of roads) for JEE / NEET.\n\n🏎️ Challenge: on a frictionless banked curve, a car goes FASTER than the ideal speed. Does it slide UP or DOWN the bank? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #circularmotion",
+   "tags": [
+    "banking of roads",
+    "circular motion",
+    "centripetal force",
+    "normal force",
+    "laws of motion",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-12T17:00:00+05:30",
+   "sheet_row": 71
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v18-recoil.mp4",
+   "title": "Why a Rifle Kicks Back #shorts",
+   "description": "The bullet and the rifle get the same momentum in opposite directions, but the bullet gets 400× the energy. Conservation of momentum, with real numbers. Class 11 Laws of Motion for JEE / NEET.\n\n🧑‍🚀 Challenge: a 50 kg astronaut floating in space throws a 2 kg wrench forward at 5 m/s. How fast does she drift back? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #momentum",
+   "tags": [
+    "recoil of gun",
+    "conservation of momentum",
+    "laws of motion",
+    "momentum",
+    "kinetic energy",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-13T07:00:00+05:30",
+   "sheet_row": 56
+  },
+  {
+   "file": "https://raw.githubusercontent.com/anandprajapati377-lab/physics-shorts/videos/shorts/v20-45deg.mp4",
+   "title": "Why 45° Throws the Farthest #shorts",
+   "description": "45° gives the maximum range, so why do real shot putters throw lower? Projectile range, the 30°/60° twist, and what changes with air drag. Class 11 Motion in a Plane for JEE / NEET.\n\n⚾ Challenge: two balls thrown at the same speed, one at 30° and one at 60°. They land at the same spot, but which lands FIRST? Comment your answer 👇\n\nNew physics Short every day at 7 AM & 5 PM - subscribe!\n\n#shorts #physics #jee #neet #projectilemotion",
+   "tags": [
+    "projectile motion",
+    "maximum range",
+    "45 degree angle",
+    "motion in a plane",
+    "complementary angles",
+    "jee physics",
+    "neet physics"
+   ],
+   "publish_at": "2026-12-13T17:00:00+05:30",
+   "sheet_row": 40
+  }
+ ]
+}
